@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "172015143567",
+    "project_id": "card-link-app",
+    "storage_bucket": "card-link-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172015143567:android:2b83f9348ec0084f01fefa",
+        "android_client_info": {
+          "package_name": "com.example.cardlink_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZ7jyduZZnZVf22uqI4XpO4720oxBDwGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
